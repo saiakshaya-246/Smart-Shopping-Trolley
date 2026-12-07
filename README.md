@@ -14,7 +14,6 @@ A smart shopping trolley that uses RFID/barcode scanning to identify products, u
 * Digital receipt generation
 * UPI QR code payment integration
 * AI-powered shopping suggestions and promotions
-* Load-cell based support for detecting unscanned items
 * React-based dashboard for monitoring cart activity
 
 ## Technologies Used
@@ -32,16 +31,9 @@ A smart shopping trolley that uses RFID/barcode scanning to identify products, u
 * Arduino UNO
 * RFID 
 * RFID Tags
-* 16x2 I2C LCD
-* Load Cell
+* LCD
 * Buzzer
 * Push Buttons
-
-### Backend & Integration
-
-* Arduino
-* Web Serial API
-* REST/API integration
 
 ### AI
 
@@ -49,7 +41,7 @@ A smart shopping trolley that uses RFID/barcode scanning to identify products, u
 
 ## How It Works
 
-1. A customer scans a product using the RFID reader or barcode scanner.
+1. A customer scans a product using the RFID reader.
 2. The product details are identified and added to the cart.
 3. The web dashboard updates the cart and total amount in real time.
 4. The LCD displays the relevant cart information.
@@ -62,7 +54,7 @@ A smart shopping trolley that uses RFID/barcode scanning to identify products, u
 
 * Real-time communication between the hardware trolley and web application.
 * Automated product identification and billing.
-* Interactive dashboard for cart analytics and live updates.
+* dashboard for cart analytics and live updates.
 * Integration of AI for personalized shopping suggestions.
 * Hardware-based approach to reduce manual billing effort.
 
@@ -71,7 +63,5 @@ A smart shopping trolley that uses RFID/barcode scanning to identify products, u
 * Cloud-based inventory management
 * Customer login and personalized shopping history
 * Mobile application integration
-* Multiple trolley and store-level monitoring
-* Online inventory synchronization
-
+* store-level monitoring
 
